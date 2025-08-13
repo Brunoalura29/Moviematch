@@ -1,4 +1,4 @@
-# 🎬 CineFinder
+# 🎬 MovieMatch
 
 Aplicação Java/Spring Boot para buscar e exibir informações de filmes e séries usando a [API do IMDb](https://imdb-api.com/).
 
